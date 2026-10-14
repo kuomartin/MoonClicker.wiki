@@ -27,6 +27,6 @@ Install Shizuku and start it by following the [official guide](https://shizuku.r
 2. If a bar at the top of the **Scripts** or **Displays** page says **Permission Required**, tap **Grant** and allow MoonClicker in the Shizuku dialog. If it says **Shizuku Not Running**, go back to step 2.
 3. The bar disappears once access is granted. You can check the state any time under **Settings → Shizuku**.
 
-Granting notification permission (**Settings → Permissions & System Features**) is recommended, so a running script shows a notification with a stop button.
+Granting notification permission (**Settings → Permissions & System Features**) is recommended, so each running script shows a notification with a stop button.
 
 Next: [Run the Example](Run-the-Example).

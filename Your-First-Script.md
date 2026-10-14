@@ -2,7 +2,7 @@
 
 Scripts are written on a computer in VS Code and run on the phone over Wi-Fi. This page goes from installing the extension to a script that opens Android Settings and taps something it recognizes on screen. Details of each step are in [docs/extension.md](https://github.com/kuomartin/MoonClicker/blob/master/docs/extension.md); the API is in [docs/lua-api.md](https://github.com/kuomartin/MoonClicker/blob/master/docs/lua-api.md) (both in Traditional Chinese).
 
-The extension's interface is currently Traditional Chinese only; the labels below give the Chinese text with a translation.
+The extension follows VS Code's display language (English or Traditional Chinese); the labels below are the English ones.
 
 ## What a script is
 
@@ -10,10 +10,12 @@ A script is a folder on the phone containing `main.lua`, optionally `script.json
 
 ## 1. Install the extension
 
-You need VS Code 1.90 or later and a phone on the same Wi-Fi network.
+You need VS Code 1.90 or later (or an editor that uses Open VSX, such as VSCodium or Cursor) and a phone on the same Wi-Fi network. The extension is published on [Open VSX](https://open-vsx.org/extension/kuomartin/moonclicker-script-workbench).
 
-1. From the [Releases](https://github.com/kuomartin/MoonClicker/releases) page, open the newest **MoonClicker VS Code Extension** release and download `moonclicker-script-workbench-<version>.vsix`.
-2. In VS Code, run **Extensions: Install from VSIX...** from the command palette and pick the file.
+- **VSCodium, Cursor, and other Open VSX editors**: search for `MoonClicker` in the Extensions view and install **MoonClicker Script Workbench**. It updates automatically.
+- **VS Code**: its Extensions view only searches the Visual Studio Marketplace, where the extension isn't listed. Click **Download** on the [Open VSX page](https://open-vsx.org/extension/kuomartin/moonclicker-script-workbench), or download the `.vsix` from [Releases](https://github.com/kuomartin/MoonClicker/releases), then run **Extensions: Install from VSIX...** from the command palette and pick the file. Install new versions the same way.
+
+The extension and the app must share the same first two version numbers (for example, extension 0.4.x with app 0.4.x).
 
 ## 2. Turn on Script Workbench on the phone
 
@@ -24,8 +26,8 @@ On Android 17, also grant **Local Network Permission** under **Settings → Perm
 
 ## 3. Connect
 
-1. In VS Code, open the **MoonClicker Scripts** view in the activity bar and click **連線到裝置** (Connect to Device).
-2. Pick your phone from the list. If it isn't found, choose **手動輸入 IP:port** (enter IP:port) and type the server address shown under **Script Workbench** on the phone.
+1. In VS Code, open the **MoonClicker Scripts** view in the activity bar and click **Connect to Device**.
+2. Pick your phone from the list. If it isn't found, choose **Enter IP:port manually** and type the server address shown under **Script Workbench** on the phone.
 3. Enter the PIN.
 4. The first time, VS Code asks for a local folder to keep this phone's scripts in. Choose an empty folder; it opens in the current window. Each script on the phone becomes a subfolder, and changes sync both ways while connected.
 
@@ -53,12 +55,14 @@ sleep(2000)
 
 ## 5. Run it
 
-With `main.lua` focused, press **F5**. VS Code saves, syncs, and runs the script on the phone: it creates the virtual display and opens Settings there. Logs appear in VS Code's Output panel under **MoonClicker Script Log**. **Shift+F5** stops a running script.
+With `main.lua` focused, press **F5**. VS Code saves, syncs, and runs the script on the phone: it creates the virtual display and opens Settings there. Logs appear in VS Code's Output panel under **MoonClicker Script Log**. **Shift+F5** stops a running script; if several are running, VS Code asks which one.
+
+Scripts on different displays can run at the same time, each with its own notification, logs, and data. A display runs one script at a time, so running another script on a busy display reports which script is using it.
 
 ## 6. Recognize something on screen
 
 1. Open the Workbench panel from the view's title bar. It shows the virtual display live; switch to it if another display is selected.
-2. Drag a box around something in Settings, such as the search icon, name the template `search`, and save it. The image is saved as `search.png` in the script folder and syncs back to your computer.
+2. In **1 · Capture**, click **Capture now**. Then in **2 · Build templates**, drag a box around something in Settings, such as the search icon, pick `hello` as the script, enter `search` as the template name, and click **Save template**. The image is saved as `search.png` in the script folder and syncs back to your computer.
 3. Replace `sleep(2000)` with:
 
 ```lua
