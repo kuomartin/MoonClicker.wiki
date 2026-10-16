@@ -1,6 +1,6 @@
 # 第一支腳本
 
-腳本在電腦上用 VS Code 寫，透過 Wi-Fi 在手機上執行。這頁從安裝擴充套件開始，寫到一支會打開 Android 設定、並點擊畫面上認出的東西的腳本。每一步的細節見 [docs/extension.md](https://github.com/kuomartin/MoonClicker/blob/master/docs/extension.md)，API 見 [docs/lua-api.md](https://github.com/kuomartin/MoonClicker/blob/master/docs/lua-api.md)。
+腳本在電腦上用 VS Code 寫，透過 Wi-Fi 在手機上執行。這頁從安裝擴充套件開始，寫到一支會打開 Android 設定、並點擊畫面上認出的東西的腳本。每一步的細節見[擴充套件說明](https://github.com/kuomartin/moonclicker-vscode/blob/master/README.zh-TW.md)，API 見 [docs/lua-api.md](https://github.com/kuomartin/MoonClicker/blob/master/docs/lua-api.md)。
 
 ## 腳本是什麼
 
@@ -8,12 +8,12 @@
 
 ## 1. 安裝擴充套件
 
-需要 VS Code 1.90 以上（或 VSCodium、Cursor 等使用 Open VSX 的編輯器），手機和電腦在同一個 Wi-Fi 網路。擴充套件發布在 [Open VSX](https://open-vsx.org/extension/kuomartin/moonclicker-script-workbench)。擴充套件的介面跟隨 VS Code 的顯示語言，以下用中文介面的名稱。
+需要 VS Code 1.90 以上（或 VSCodium、Cursor 等使用 Open VSX 的編輯器），手機和電腦在同一個 Wi-Fi 網路。在擴充套件面板搜尋 `MoonClicker`，安裝「MoonClicker 腳本工作台」，之後會自動更新。擴充套件的介面跟隨 VS Code 的顯示語言，以下用中文介面的名稱。
 
-- **VSCodium、Cursor 等使用 Open VSX 的編輯器**：在擴充套件面板搜尋 `MoonClicker`，安裝「MoonClicker 腳本工作台」，之後會自動更新。
-- **VS Code**：擴充套件面板只搜尋 Visual Studio Marketplace，找不到這個擴充套件。在 [Open VSX 頁面](https://open-vsx.org/extension/kuomartin/moonclicker-script-workbench)點 **Download**，或從 [Releases](https://github.com/kuomartin/MoonClicker/releases) 下載 `.vsix`，再於命令選擇區執行 **Extensions: Install from VSIX...** 選擇檔案。新版也用同樣方式安裝。
+- **VS Code**：擴充套件在 [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=kuomartin.moonclicker-script-workbench)。
+- **VSCodium、Cursor 等使用 Open VSX 的編輯器**：擴充套件在 [Open VSX](https://open-vsx.org/extension/kuomartin/moonclicker-script-workbench)。
 
-擴充套件與 App 的版本號前兩碼要相同，例如擴充套件 0.4.x 配 App 0.4.x。
+擴充套件與 App 的版本號前兩碼要相同，例如擴充套件 0.5.x 配 App 0.5.x。
 
 ## 2. 在手機上開啟腳本工作台
 

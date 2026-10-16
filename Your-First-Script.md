@@ -1,6 +1,6 @@
 # Your First Script
 
-Scripts are written on a computer in VS Code and run on the phone over Wi-Fi. This page goes from installing the extension to a script that opens Android Settings and taps something it recognizes on screen. Details of each step are in [docs/extension.md](https://github.com/kuomartin/MoonClicker/blob/master/docs/extension.md); the API is in [docs/lua-api.md](https://github.com/kuomartin/MoonClicker/blob/master/docs/lua-api.md) (both in Traditional Chinese).
+Scripts are written on a computer in VS Code and run on the phone over Wi-Fi. This page goes from installing the extension to a script that opens Android Settings and taps something it recognizes on screen. Details of each step are in the [extension README](https://github.com/kuomartin/moonclicker-vscode); the API is in [docs/lua-api.md](https://github.com/kuomartin/MoonClicker/blob/master/docs/lua-api.md) (in Traditional Chinese).
 
 The extension follows VS Code's display language (English or Traditional Chinese); the labels below are the English ones.
 
@@ -10,12 +10,12 @@ A script is a folder on the phone containing `main.lua`, optionally `script.json
 
 ## 1. Install the extension
 
-You need VS Code 1.90 or later (or an editor that uses Open VSX, such as VSCodium or Cursor) and a phone on the same Wi-Fi network. The extension is published on [Open VSX](https://open-vsx.org/extension/kuomartin/moonclicker-script-workbench).
+You need VS Code 1.90 or later (or an editor that uses Open VSX, such as VSCodium or Cursor) and a phone on the same Wi-Fi network. Search for `MoonClicker` in the Extensions view and install **MoonClicker Script Workbench**; it updates automatically.
 
-- **VSCodium, Cursor, and other Open VSX editors**: search for `MoonClicker` in the Extensions view and install **MoonClicker Script Workbench**. It updates automatically.
-- **VS Code**: its Extensions view only searches the Visual Studio Marketplace, where the extension isn't listed. Click **Download** on the [Open VSX page](https://open-vsx.org/extension/kuomartin/moonclicker-script-workbench), or download the `.vsix` from [Releases](https://github.com/kuomartin/MoonClicker/releases), then run **Extensions: Install from VSIX...** from the command palette and pick the file. Install new versions the same way.
+- **VS Code**: the extension is on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=kuomartin.moonclicker-script-workbench).
+- **VSCodium, Cursor, and other Open VSX editors**: the extension is on [Open VSX](https://open-vsx.org/extension/kuomartin/moonclicker-script-workbench).
 
-The extension and the app must share the same first two version numbers (for example, extension 0.4.x with app 0.4.x).
+The extension and the app must share the same first two version numbers (for example, extension 0.5.x with app 0.5.x).
 
 ## 2. Turn on Script Workbench on the phone
 
